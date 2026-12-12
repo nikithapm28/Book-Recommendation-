@@ -29,6 +29,16 @@ recommender_models.py ──► BM25 Top-50 retrieval ──► XGBoost Top-10 r
 
 This builds `outputs/book_recommender.db`, runs the SQL queries, evaluates BM25 vs. XGBoost, saves the figures, and opens the interactive recommendation prompt (`q` to exit).
 
+## Local Web App
+
+After installing the dependencies and building the database, start the simple browser interface:
+
+```bash
+python3 app.py
+```
+
+Then open <http://127.0.0.1:8000>. The app trains the recommender when it starts, so its first launch may take a little while. Press `Ctrl+C` in the terminal to stop it. The server listens only on your own computer; no GitHub push is involved.
+
 ## How to Generate the Graphs
 
 Running `python main.py` automatically generates all 6 charts. To regenerate only the charts from the existing database:
